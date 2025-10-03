@@ -1,0 +1,29 @@
+
+.player-board{
+    height: 500px;
+    width: 500px;
+    background-color: green;
+    display: grid;
+    /* flex-wrap: wrap; */
+    margin: 30px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.ai-board{
+    margin: 30px;
+    height: 500px;
+    width: 500px;
+    background-color: purple;
+    display: grid;
+    /* flex-wrap: wrap; */
+}
+/* 
+.player-box , .ai-box{
+ height: 70px;
+ width: 70px;
+ border: 1px solid;   
+} */
